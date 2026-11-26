@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Biuro nieruchomości Pruszków - Luksordom | mieszkania, domy, działki</title>
+<meta name="description" content="Luksordom - biuro nieruchomości w Pruszkowie. Sprzedaż, kupno i wynajem mieszkań, domów i działek w Pruszkowie, Warszawie i okolicach, z prawnikiem w zespole.">
+<meta name="theme-color" content="#14110D">
+<link rel="icon" type="image/png" href="img/ikona-192.png">
+<link rel="preload" href="fonts/marcellus-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/manrope-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/warszawa-1717.webp" imagesrcset="img/warszawa-860.webp 860w, img/warszawa-1280.webp 1280w, img/warszawa-1717.webp 1717w" imagesizes="(max-width: 900px) 150vw, 1717px" fetchpriority="high">
+<style>
+@font-face{font-family:"Marcellus";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/marcellus-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B7,U+00BB,U+00D3,U+00F3,U+2013,U+2018-2019,U+201C-201E,U+2022,U+2026}
+@font-face{font-family:"Marcellus";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/marcellus-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/manrope-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B2,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026,U+20AC}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/manrope-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{
+  --cz:#14110D;--cz2:#1E1A14;--zl:#E3A53C;--zl-j:#F0C060;--zl-g:#C98A22;--zl-t:#8A560C;
+  --tx:#1D1F23;--tx2:#4A4F57;--sz:#F3F4F6;--li:#E2E4E8;--bi:#fff;
+  --sz-max:1240px;--pad:clamp(16px,4vw,40px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;font:16px/1.6 "Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tx);background:var(--bi);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Marcellus",Georgia,serif;font-weight:400;line-height:1.15;margin:0;letter-spacing:.005em}
+h2{font-size:clamp(30px,3.6vw,46px)}
+h3{font-size:clamp(21px,1.8vw,25px)}
+p{margin:0}
+.wrap{max-width:var(--sz-max);margin:0 auto;padding:0 var(--pad)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:3px;font:700 16px/1 "Manrope",sans-serif;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn-zl{background:var(--zl);color:var(--cz);border-color:var(--zl)}
+.btn-zl:hover{background:var(--zl-j);border-color:var(--zl-j)}
+.btn-kontur{border-color:rgba(240,192,96,.7);color:#fff}
+.btn-kontur:hover{border-color:var(--zl-j);color:var(--zl-j)}
+.btn-ciemny{background:var(--cz);color:#fff;border-color:var(--cz)}
+.btn-ciemny:hover{background:#2b251c}
+
+/* naglowek */
+.top{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--li)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.logo img{height:54px;width:auto}
+.menu{display:flex;align-items:center;gap:30px}
+.menu a{text-decoration:none;font-weight:600;font-size:15.5px;color:var(--tx)}
+.menu a:not(.btn):hover{color:var(--zl-t)}
+.menu .btn{min-height:44px;padding:0 18px;font-size:15px;border-color:var(--zl-g);color:var(--tx)}
+.menu .btn:hover{background:var(--zl);border-color:var(--zl)}
+.burger{display:none;background:none;border:0;padding:10px;margin-right:-10px;cursor:pointer}
+.burger span{display:block;width:26px;height:2px;background:var(--cz);margin:6px 0;transition:transform .25s,opacity .2s}
+.top.otwarte .burger span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.top.otwarte .burger span:nth-child(2){opacity:0}
+.top.otwarte .burger span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+/* pierwszy ekran */
+.hero{position:relative;display:grid;grid-template-columns:50fr 50fr;height:clamp(560px,calc(100svh - 72px),900px);background:var(--cz);color:#fff;overflow:hidden}
+.hero-tekst{display:flex;flex-direction:column;justify-content:center;padding:40px clamp(28px,4.5vw,72px) 96px max(var(--pad),calc((100vw - var(--sz-max))/2 + var(--pad)))}
+.hero h1{font-size:clamp(34px,3.2vw,54px);max-width:17ch}
+.hero .lead{margin-top:22px;font-size:clamp(16px,1.2vw,18.5px);line-height:1.6;color:#D9D4CB;max-width:46ch}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero .adres{margin-top:28px;font-size:14.5px;color:#A9A398}
+.hero-foto{position:relative;min-width:0}
+.hero-foto img{width:100%;height:100%;object-fit:cover;object-position:60% 55%}
+.hero-foto::before{content:"";position:absolute;inset:0 auto 0 0;width:22%;background:linear-gradient(90deg,var(--cz),rgba(20,17,13,0));z-index:1;pointer-events:none}
+.luk{position:absolute;left:0;right:0;bottom:-1px;z-index:2;width:100%;height:clamp(44px,6vw,90px);display:block;pointer-events:none}
+
+/* sekcje */
+.sekcja{padding:clamp(64px,8vw,112px) 0}
+.szara{background:var(--sz)}
+.glowa{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:clamp(28px,3.5vw,44px)}
+.glowa p{color:var(--tx2);max-width:52ch;margin-top:12px}
+.link-zl{font-weight:700;color:var(--zl-t);text-decoration:none;white-space:nowrap;border-bottom:1.5px solid rgba(138,86,12,.35);padding-bottom:2px}
+.link-zl:hover{border-color:var(--zl-t)}
+
+/* oferty */
+.oferty-tor{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px max(var(--pad),calc(50vw - var(--sz-max)/2 + var(--pad))) 8px;scroll-padding-left:max(var(--pad),calc(50vw - var(--sz-max)/2 + var(--pad)));margin:0 calc(50% - 50vw);cursor:grab;overscroll-behavior-x:contain}
+.oferty-tor::-webkit-scrollbar{display:none}
+.oferty-tor.ciagnie{cursor:grabbing;scroll-snap-type:none}
+.oferty-tor.ciagnie a{pointer-events:none}
+.oferta{flex:0 0 clamp(272px,27vw,352px);scroll-snap-align:start;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--li);border-radius:4px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .2s,box-shadow .2s}
+.oferta:hover{border-color:var(--zl);box-shadow:0 10px 28px -14px rgba(20,17,13,.35)}
+.oferta .foto{aspect-ratio:3/2;overflow:hidden;background:var(--sz)}
+.oferta .foto img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.oferta:hover .foto img{transform:scale(1.03)}
+.oferta .opis{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.oferta .typ{font-size:13.5px;font-weight:700;color:var(--zl-t)}
+.oferta h3{font-size:20px;line-height:1.25}
+.oferta .gdzie{font-size:14.5px;color:var(--tx2)}
+.oferta .dane{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:auto;padding-top:14px;border-top:1px solid var(--li)}
+.oferta .cena{font-weight:800;font-size:19px;color:var(--cz)}
+.oferta .param{font-size:14px;color:var(--tx2);white-space:nowrap}
+.tor-nawi{display:flex;gap:10px}
+.tor-nawi button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--li);background:#fff;cursor:pointer;display:grid;place-items:center;transition:border-color .2s}
+.tor-nawi button:hover{border-color:var(--zl)}
+.tor-nawi svg{width:18px;height:18px;stroke:var(--cz);fill:none;stroke-width:2}
+
+/* uslugi */
+.uslugi{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,3vw,44px) clamp(24px,3vw,40px)}
+.usluga .kadr{aspect-ratio:1536/684;overflow:hidden;border-radius:4px;background:var(--sz)}
+.usluga .kadr img{width:100%;height:100%;object-fit:cover}
+.usluga h3{margin-top:22px}
+.usluga p{margin-top:10px;color:var(--tx2)}
+.usluga ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:7px}
+.usluga li{position:relative;padding-left:22px;font-size:15.5px}
+.usluga li::before{content:"";position:absolute;left:0;top:.62em;width:11px;height:7px;border:solid var(--zl-g);border-width:1.6px 1.6px 0 0;transform:rotate(-45deg) skew(0)}
+
+/* jak pracujemy */
+.punkty{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,3vw,44px) clamp(24px,3vw,48px)}
+.punkt{padding-top:20px;position:relative}
+.punkt::before{content:"";position:absolute;top:0;left:0;width:64px;height:12px;border-top:2px solid var(--zl);border-radius:50% 50% 0 0/100% 100% 0 0}
+.punkt h3{font-size:22px}
+.punkt p{margin-top:10px;color:var(--tx2)}
+
+/* zespol */
+.zespol{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.osoba{border:1px solid var(--li);border-radius:4px;padding:28px 26px;position:relative;background:#fff}
+.osoba::before{content:"";position:absolute;left:26px;right:26px;top:-1px;height:2px;background:var(--zl)}
+.osoba h3{font-size:24px}
+.osoba .rola{color:var(--tx2);margin-top:6px;font-size:15px}
+.osoba .kont{margin-top:20px;display:grid;gap:4px}
+.osoba .kont a{text-decoration:none;font-weight:600}
+.osoba .kont a:hover{color:var(--zl-t)}
+.osoba .kont a.tel{font-size:19px;font-weight:800}
+
+/* ciemna sekcja */
+.zglos{background:var(--cz);color:#fff;position:relative;overflow:hidden}
+.zglos .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.zglos p{color:#D9D4CB;margin-top:16px;max-width:54ch;font-size:17px}
+.zglos .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.dom-kontur{width:100%;max-width:400px;justify-self:end;height:auto}
+
+/* kontakt */
+.kontakt{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,5vw,72px)}
+.dane-k{display:grid;gap:22px;align-content:start}
+.dane-k .w{font-size:15px;color:var(--tx2)}
+.dane-k .w b{display:block;color:var(--tx);font-size:18px;font-weight:700;margin-top:2px}
+.dane-k a{text-decoration:none}
+.dane-k a:hover b{color:var(--zl-t)}
+form{background:#fff;border:1px solid var(--li);border-radius:4px;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:grid;gap:6px;font-size:14px;font-weight:700}
+label.cala{grid-column:1/-1}
+input,select,textarea{font:16px/1.4 "Manrope",sans-serif;padding:12px 14px;border:1.5px solid #CDD1D7;border-radius:3px;background:#fff;color:var(--tx);width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--zl-g)}
+textarea{min-height:120px;resize:vertical}
+.zgoda{grid-column:1/-1;display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13.5px;color:var(--tx2)}
+.zgoda input{width:18px;height:18px;margin-top:2px;flex:none;accent-color:var(--zl-g)}
+form .btn{grid-column:1/-1;justify-self:start}
+.komunikat{grid-column:1/-1;font-size:14.5px;color:var(--zl-t);font-weight:600;min-height:1em}
+
+/* stopka */
+.stopka{border-top:1px solid var(--li);padding:44px 0 32px;font-size:15px;color:var(--tx2)}
+.stopka .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+.stopka img{height:40px;width:auto;margin-bottom:14px}
+.stopka h4{margin:0 0 10px;font:700 15px "Manrope",sans-serif;color:var(--tx)}
+.stopka a{text-decoration:none}
+.stopka a:hover{color:var(--zl-t)}
+.stopka ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.stopka .dol{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid var(--li);padding-top:22px;margin-top:8px;font-size:14px}
+
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}
+
+
+@media (max-width:1080px){
+  .punkty{grid-template-columns:1fr 1fr}
+  .zespol{grid-template-columns:1fr 1fr 1fr;gap:16px}
+  .osoba{padding:24px 20px}
+}
+@media (max-width:900px){
+  .menu{position:fixed;inset:72px 0 auto 0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:8px var(--pad) 24px;border-bottom:1px solid var(--li);transform:translateY(-120%);transition:transform .3s;z-index:-1;box-shadow:0 20px 30px -20px rgba(0,0,0,.25)}
+  .top.otwarte .menu{transform:none}
+  .menu a:not(.btn){padding:15px 0;border-bottom:1px solid var(--li);font-size:17px}
+  .menu .btn{margin-top:18px;min-height:50px}
+  .burger{display:block}
+  .hero{grid-template-columns:1fr;grid-template-rows:auto 1fr;height:auto;min-height:calc(100svh - 64px)}
+  .hero-foto{order:-1;height:clamp(150px,calc(46svh - 110px),330px)}
+  .hero-foto img{position:absolute;inset:0}
+  .hero-foto::before{inset:auto 0 0 0;width:auto;height:40%;background:linear-gradient(0deg,var(--cz),rgba(20,17,13,0))}
+  .hero-tekst{padding:8px var(--pad) 64px;justify-content:center}
+  .hero h1{max-width:20ch}
+  .zglos .wrap{grid-template-columns:1fr}
+  .dom-kontur{justify-self:start;max-width:220px;order:-1}
+  .kontakt{grid-template-columns:1fr}
+  .uslugi{grid-template-columns:1fr}
+  .zespol{grid-template-columns:1fr}
+  .stopka .wrap{grid-template-columns:1fr 1fr}
+  .stopka .wrap > div:first-child{grid-column:1/-1}
+}
+@media (max-width:600px){
+  html{scroll-padding-top:64px}
+  .top .wrap{height:64px}
+  .menu{inset:64px 0 auto 0}
+  .logo img{height:38px}
+  .hero h1{font-size:clamp(28px,8vw,34px)}
+  .hero .lead{margin-top:14px;font-size:15.5px}
+  .hero .cta{margin-top:24px;gap:10px}
+  .hero .cta .btn{flex:1 1 140px;padding:0 14px}
+  .hero .adres{display:none}
+  .glowa{flex-direction:column;align-items:flex-start}
+  .tor-nawi{display:none}
+  .oferta{flex-basis:82vw}
+  .punkty{grid-template-columns:1fr}
+  form{grid-template-columns:1fr}
+}
+@media (max-width:600px) and (max-height:700px){
+  .hero h1{font-size:27px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Luksordom - strona główna"><img src="img/logo-504.webp" width="504" height="150" alt="Luksordom - biuro nieruchomości"></a>
+    <nav class="menu" id="menu" aria-label="Menu główne">
+      <a href="#oferty">Oferty</a>
+      <a href="#uslugi">Usługi</a>
+      <a href="#zespol">Nasz zespół</a>
+      <a href="#zglos">Zgłoś ofertę</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="btn" href="tel:+48690342677">690 342 677</a>
+    </nav>
+    <button class="burger" type="button" aria-label="Otwórz menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-tekst">
+    <h1>Biuro nieruchomości w&nbsp;Pruszkowie, które traktuje Twoją sprawę jak własną</h1>
+    <p class="lead">Mieszkania, domy i działki w Pruszkowie, Warszawie i okolicach. Sprzedaż, kupno i wynajem z prawnikiem w zespole i bez ukrytych kosztów.</p>
+    <div class="cta">
+      <a class="btn btn-zl" href="#oferty">Zobacz oferty</a>
+      <a class="btn btn-kontur" href="tel:+48690342677">690 342 677</a>
+    </div>
+    <p class="adres">ul. Cegielniana 15/19, 05-803 Pruszków</p>
+  </div>
+  <div class="hero-foto">
+    <img src="img/warszawa-1280.webp" srcset="img/warszawa-860.webp 860w, img/warszawa-1280.webp 1280w, img/warszawa-1717.webp 1717w" sizes="(max-width: 900px) 150vw, 1717px" width="1717" height="916" alt="Panorama Warszawy o zachodzie słońca" fetchpriority="high">
+  </div>
+  <svg class="luk" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 90 L0 70 Q720 -10 1440 70 L1440 90 Z" fill="#fff"/>
+    <path d="M-10 72 Q720 -12 1450 72" fill="none" stroke="#E3A53C" stroke-width="3" vector-effect="non-scaling-stroke"/>
+  </svg>
+</section>
+
+<section class="sekcja" id="oferty">
+  <div class="wrap">
+    <div class="glowa">
+      <div>
+        <h2>Najnowsze oferty</h2>
+        <p>Wybrane nieruchomości z naszej bazy. Wszystkie 23 oferty, z wyszukiwarką według ceny, metrażu i lokalizacji, będą w zakładce Oferty.</p>
+      </div>
+      <div class="tor-nawi">
+        <button type="button" data-kier="-1" aria-label="Poprzednie oferty"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" data-kier="1" aria-label="Następne oferty"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="oferty-tor" id="tor">
+      <a class="oferta" href="https://www.luksordom.pl/oferta/28-2-1/pruszkow-przestronne-72-2-m2-loggia-3-pokoje-pruszkow-osiedle-staszica" target="_blank" rel="noopener">
+        <div class="foto"><img src="img/of-74.webp" width="800" height="533" alt="Mieszkanie z loggią na Osiedlu Staszica w Pruszkowie" loading="lazy" draggable="false"></div>
+        <div class="opis"><span class="typ">Mieszkanie, sprzedaż</span><h3>3 pokoje z loggią, 72,2 m²</h3><span class="gdzie">Pruszków, Osiedle Staszica</span>
+        <div class="dane"><span class="cena">850 000 zł</span><span class="param">72,2 m² · 3 pok.</span></div></div>
+      </a>
+      <a class="oferta" href="https://www.luksordom.pl/oferta/24-1-1/reguly-nowoczesny-dom-z-ogrodem-reguly-5-min-do-wkd-148-5m2" target="_blank" rel="noopener">
+        <div class="foto"><img src="img/of-62.webp" width="800" height="533" alt="Kuchnia w nowoczesnym domu w Regułach" loading="lazy" draggable="false"></div>
+        <div class="opis"><span class="typ">Dom, sprzedaż</span><h3>Nowoczesny dom z ogrodem, 5 min do WKD</h3><span class="gdzie">Reguły, gm. Michałowice</span>
+        <div class="dane"><span class="cena">2 170 000 zł</span><span class="param">148,5 m² · 5 pok.</span></div></div>
+      </a>
+      <a class="oferta" href="https://www.luksordom.pl/oferta/27-2-1/warszawa-aluzyjna-2-pokoje-44-m2-balkon-5-pietro-z-winda-bialoleka-ul-aluzyjna" target="_blank" rel="noopener">
+        <div class="foto"><img src="img/of-78.webp" width="800" height="533" alt="Pokój dzienny w mieszkaniu przy ul. Aluzyjnej" loading="lazy" draggable="false"></div>
+        <div class="opis"><span class="typ">Mieszkanie, sprzedaż</span><h3>2 pokoje z balkonem, 5. piętro z windą</h3><span class="gdzie">Warszawa, Białołęka, ul. Aluzyjna</span>
+        <div class="dane"><span class="cena">600 000 zł</span><span class="param">44,3 m² · 2 pok.</span></div></div>
+      </a>
+      <a class="oferta" href="https://www.luksordom.pl/oferta/19-1-1/zielonka-ossowska-okazja-komfortowy-dom-z-garazem-180-m2-zielonka" target="_blank" rel="noopener">
+        <div class="foto"><img src="img/of-77.webp" width="800" height="533" alt="Dom z garażem i ogrodem w Zielonce" loading="lazy" draggable="false"></div>
+        <div class="opis"><span class="typ">Dom, sprzedaż</span><h3>Dom z garażem na działce 572 m²</h3><span class="gdzie">Zielonka, ul. Ossowska</span>
+        <div class="dane"><span class="cena">1 390 000 zł</span><span class="param">180 m² · 4 pok.</span></div></div>
+      </a>
+      <a class="oferta" href="https://www.luksordom.pl/oferta/26-2-1/pruszkow-sloneczne-2-pokoje-100m-od-stacji-wkd-38-m2-balkon-i-piwnica" target="_blank" rel="noopener">
+        <div class="foto"><img src="img/of-64.webp" width="800" height="533" alt="Słoneczny pokój w mieszkaniu przy ul. Ewy w Pruszkowie" loading="lazy" draggable="false"></div>
+        <div class="opis"><span class="typ">Mieszkanie, sprzedaż</span><h3>Słoneczne 2 pokoje, 100 m od stacji WKD</h3><span class="gdzie">Pruszków, ul. Ewy</span>
+        <div class="dane"><span class="cena">460 000 zł</span><span class="param">38 m² · 2 pok.</span></div></div>
+      </a>
+      <a class="oferta" href="https://www.luksordom.pl/oferta/25-3-1/wladyslawow-dzialka-budowlana-1-220-m2-wladyslawow-mpzp-prad-udzial-w-drodze" target="_blank" rel="noopener">
+        <div class="foto"><img src="img/of-70.webp" width="800" height="450" alt="Działka budowlana we Władysławowie z lotu ptaka" loading="lazy" draggable="false"></div>
+        <div class="opis"><span class="typ">Działka, sprzedaż</span><h3>Działka budowlana z MPZP i prądem</h3><span class="gdzie">Władysławów, gm. Lesznowola</span>
+        <div class="dane"><span class="cena">710 000 zł</span><span class="param">1 220 m²</span></div></div>
+      </a>
+      <a class="oferta" href="https://www.luksordom.pl/oferta/21-1-1/warszawa-myszkowska-gotowiec-inwestycyjny-3-mieszkania-lokal-240-m2-przy-metrze" target="_blank" rel="noopener">
+        <div class="foto"><img src="img/of-58.webp" width="800" height="450" alt="Dom mieszkalno-usługowy na Targówku z lotu ptaka" loading="lazy" draggable="false"></div>
+        <div class="opis"><span class="typ">Dom, sprzedaż</span><h3>Gotowiec inwestycyjny: 3 mieszkania i lokal</h3><span class="gdzie">Warszawa, Targówek, przy metrze</span>
+        <div class="dane"><span class="cena">2 300 000 zł</span><span class="param">240 m² · 8 pok.</span></div></div>
+      </a>
+      <a class="oferta" href="https://www.luksordom.pl/oferta/20-3-1/wierzbica-dzialka-inwestycyjna-2-180-m2-serock-wierzbica-zalew-zegrzynski" target="_blank" rel="noopener">
+        <div class="foto"><img src="img/of-80.webp" width="800" height="441" alt="Działka inwestycyjna w Wierzbicy przy Zalewie Zegrzyńskim" loading="lazy" draggable="false"></div>
+        <div class="opis"><span class="typ">Działka, sprzedaż</span><h3>Działka inwestycyjna przy Zalewie Zegrzyńskim</h3><span class="gdzie">Serock, Wierzbica</span>
+        <div class="dane"><span class="cena">380 000 zł</span><span class="param">2 180 m²</span></div></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="sekcja szara" id="uslugi">
+  <div class="wrap">
+    <div class="glowa"><div><h2>W czym pomagamy</h2><p>Prowadzimy całą transakcję: od pierwszej rozmowy, przez prezentację i negocjacje, po podpisanie umowy lub aktu notarialnego.</p></div></div>
+    <div class="uslugi">
+      <article class="usluga">
+        <div class="kadr"><img src="img/u-sprzedaz.webp" width="1100" height="490" alt="Ogród przy domu na sprzedaż" loading="lazy"></div>
+        <h3>Sprzedaż mieszkania, domu lub działki</h3>
+        <p>Przygotujemy zdjęcia i opis, wypromujemy ofertę w portalach i mediach społecznościowych i dotrzemy do osób, które już szukają nieruchomości.</p>
+        <ul><li>negocjacje z kupującymi w Twoim imieniu</li><li>sprawdzenie dokumentów i stanu prawnego</li><li>obsługa aż do aktu notarialnego</li></ul>
+      </article>
+      <article class="usluga">
+        <div class="kadr"><img src="img/u-kupno.webp" width="1100" height="490" alt="Kuchnia w domu z oferty biura" loading="lazy"></div>
+        <h3>Pomoc przy zakupie</h3>
+        <p>Pokażemy tylko oferty zgodne z Twoimi oczekiwaniami i budżetem, do zamieszkania albo pod inwestycję, i sprawdzimy je pod kątem prawnym.</p>
+        <ul><li>bez przypadkowych ogłoszeń</li><li>negocjacje ceny i warunków</li><li>bezpieczna transakcja krok po kroku</li></ul>
+      </article>
+      <article class="usluga">
+        <div class="kadr"><img src="img/u-wynajem.webp" width="1100" height="490" alt="Umeblowany pokój w mieszkaniu na wynajem" loading="lazy"></div>
+        <h3>Wynajem Twojej nieruchomości</h3>
+        <p>Znajdziemy solidnego najemcę dla mieszkania, domu lub lokalu, zanim podpiszesz umowę, sprawdzimy kandydatów.</p>
+        <ul><li>atrakcyjna prezentacja i promocja oferty</li><li>weryfikacja najemców</li><li>umowa chroniąca Twoje interesy</li></ul>
+      </article>
+      <article class="usluga">
+        <div class="kadr"><img src="img/u-najem.webp" width="1100" height="490" alt="Balkon mieszkania z widokiem na osiedle" loading="lazy"></div>
+        <h3>Mieszkanie na wynajem dla Ciebie</h3>
+        <p>Zamiast przeglądać setki ogłoszeń, dostajesz sprawdzone propozycje, w nowych inwestycjach i w klimatycznych kamienicach.</p>
+        <ul><li>oferty dopasowane do stylu życia i budżetu</li><li>jasne zasady i koszty najmu</li><li>wsparcie aż do podpisania umowy</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sekcja" id="jak">
+  <div class="wrap">
+    <div class="glowa"><div><h2>Jak pracujemy</h2><p>Jesteśmy niewielkim biurem, dlatego każdą transakcję prowadzimy osobiście i od początku do końca.</p></div></div>
+    <div class="punkty">
+      <div class="punkt"><h3>Przejrzyste zasady</h3><p>Bez ukrytych kosztów, dodatkowych prowizji i zapisów w umowie napisanych drobnym drukiem.</p></div>
+      <div class="punkt"><h3>Wsparcie prawne</h3><p>Dokumenty przygotowujemy i sprawdzamy razem z naszą kancelarią prawną, a w zespole jest prawnik.</p></div>
+      <div class="punkt"><h3>Dobra prezentacja</h3><p>Profesjonalne zdjęcia, filmy, wirtualne spacery 3D, portale branżowe i media społecznościowe.</p></div>
+      <div class="punkt"><h3>Znajomość okolicy</h3><p>Wiemy, które okolice zyskują na wartości, gdzie warto inwestować i czego szukają najemcy.</p></div>
+      <div class="punkt"><h3>Spotkania w Twoim rytmie</h3><p>Godziny spotkań i sposób kontaktu dopasowujemy do Ciebie: telefon, e-mail albo wiadomość.</p></div>
+      <div class="punkt"><h3>Szybka odpowiedź</h3><p>Odbieramy telefony, oddzwaniamy i odpisujemy tak szybko, jak to możliwe, bo w nieruchomościach liczy się czas.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sekcja szara" id="zespol">
+  <div class="wrap">
+    <div class="glowa"><div><h2>Nasz zespół</h2><p>Zadzwoń bezpośrednio do osoby, która poprowadzi Twoją sprawę.</p></div></div>
+    <div class="zespol">
+      <div class="osoba"><h3>Konrad Jarych</h3><p class="rola">Doradca ds. nieruchomości, prezes zarządu</p><div class="kont"><a class="tel" href="tel:+48690342677">690 342 677</a><a href="mailto:kontakt@luksordom.pl">kontakt@luksordom.pl</a></div></div>
+      <div class="osoba"><h3>Anna Majchrzak</h3><p class="rola">Ekspert ds. nieruchomości, prawnik</p><div class="kont"><a class="tel" href="tel:+48733746787">733 746 787</a><a href="mailto:anna.majchrzak@luksordom.pl">anna.majchrzak@luksordom.pl</a></div></div>
+      <div class="osoba"><h3>Wiktoria Pakos</h3><p class="rola">Doradca ds. nieruchomości</p><div class="kont"><a class="tel" href="tel:+48570193750">570 193 750</a><a href="mailto:wiktoria.pakos@luksordom.pl">wiktoria.pakos@luksordom.pl</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sekcja zglos" id="zglos">
+  <div class="wrap">
+    <div>
+      <h2>Masz nieruchomość do sprzedania albo wynajęcia?</h2>
+      <p>Zgłoś ją w kilka minut, a oddzwonimy i umówimy się na obejrzenie. Szukasz czegoś konkretnego? Napisz, czego szukasz, a damy znać, gdy pojawi się pasująca oferta.</p>
+      <div class="cta">
+        <a class="btn btn-zl" href="#kontakt" data-temat="Zgłaszam ofertę">Zgłoś ofertę</a>
+        <a class="btn btn-kontur" href="#kontakt" data-temat="Szukam nieruchomości">Zgłoś, czego szukasz</a>
+      </div>
+    </div>
+    <svg class="dom-kontur" viewBox="0 0 400 300" fill="none" stroke="#E3A53C" stroke-width="5" stroke-linejoin="miter" aria-hidden="true">
+      <path d="M232 238V40l38-28 38 28v198"/>
+      <path d="M308 238V96l34 22v120"/>
+      <path d="M170 238V96l38-26 24 16"/>
+      <path d="M40 150L124 78l84 72"/>
+      <path d="M62 132v106h126V132"/>
+      <path d="M150 238v-48h-30v48" stroke-width="4"/>
+      <path d="M84 168h28v28H84zM98 168v28M84 182h28" stroke-width="4"/>
+      <path d="M252 62v160M288 62v160M252 100h36M252 140h36M252 180h36" stroke-width="2.5" opacity=".55"/>
+      <path d="M10 262Q200 220 390 262" stroke-width="6"/>
+    </svg>
+  </div>
+</section>
+
+<section class="sekcja szara" id="kontakt">
+  <div class="wrap kontakt">
+    <div>
+      <h2>Kontakt</h2>
+      <div class="dane-k" style="margin-top:28px">
+        <a class="w" href="tel:+48690342677">Telefon<b>+48 690 342 677</b></a>
+        <a class="w" href="mailto:kontakt@luksordom.pl">E-mail<b>kontakt@luksordom.pl</b></a>
+        <a class="w" href="https://www.google.com/maps/search/?api=1&amp;query=Cegielniana+15%2F19+05-803+Pruszk%C3%B3w" target="_blank" rel="noopener">Biuro (zobacz na mapie)<b>ul. Cegielniana 15/19, 05-803 Pruszków</b></a>
+        <p class="w">Luksordom Sp. z o.o.</p>
+      </div>
+    </div>
+    <form id="formularz" novalidate>
+      <label>Imię i nazwisko<input name="imie" autocomplete="name"></label>
+      <label>Telefon<input name="tel" type="tel" autocomplete="tel"></label>
+      <label class="cala">E-mail<input name="email" type="email" autocomplete="email"></label>
+      <label class="cala">Temat
+        <select name="temat" id="temat">
+          <option>Pytanie o ofertę</option>
+          <option>Zgłaszam ofertę</option>
+          <option>Szukam nieruchomości</option>
+          <option>Wynajem</option>
+          <option>Inna sprawa</option>
+        </select>
+      </label>
+      <label class="cala">Wiadomość<textarea name="wiad"></textarea></label>
+      <label class="zgoda"><input type="checkbox" name="zgoda">Wyrażam zgodę na przetwarzanie moich danych w celu odpowiedzi na zapytanie. Akceptuję politykę prywatności.</label>
+      <button class="btn btn-ciemny" type="submit">Wyślij wiadomość</button>
+      <p class="komunikat" id="komunikat" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="stopka">
+  <div class="wrap">
+    <div>
+      <img src="img/logo-504.webp" width="504" height="150" alt="Luksordom" loading="lazy">
+      <p>Luksordom Sp. z o.o.<br>ul. Cegielniana 15/19, 05-803 Pruszków</p>
+    </div>
+    <div>
+      <h4>Kontakt</h4>
+      <ul><li><a href="tel:+48690342677">+48 690 342 677</a></li><li><a href="mailto:kontakt@luksordom.pl">kontakt@luksordom.pl</a></li></ul>
+    </div>
+    <div>
+      <h4>Obserwuj nas</h4>
+      <ul>
+        <li><a href="https://www.facebook.com/profile.php?id=61591479996251" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.instagram.com/luksordom/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/@luksordompl" target="_blank" rel="noopener">TikTok</a></li>
+        <li><a href="https://www.youtube.com/channel/UCwWPj70sNCDgwRszW12e6cA" target="_blank" rel="noopener">YouTube</a></li>
+      </ul>
+    </div>
+    <div class="dol">
+      <span>© 2026 Luksordom Sp. z o.o.</span>
+      <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=luksordom.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var top=document.getElementById('top'),b=top.querySelector('.burger');
+  b.addEventListener('click',function(){var o=top.classList.toggle('otwarte');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Zamknij menu':'Otwórz menu');});
+  top.querySelectorAll('.menu a').forEach(function(a){a.addEventListener('click',function(){top.classList.remove('otwarte');b.setAttribute('aria-expanded','false');});});
+
+  var tor=document.getElementById('tor');
+  document.querySelectorAll('.tor-nawi button').forEach(function(x){x.addEventListener('click',function(){
+    var k=tor.querySelector('.oferta');var d=k?k.getBoundingClientRect().width+22:340;
+    tor.scrollBy({left:d*+x.dataset.kier,behavior:'smooth'});});});
+  var dn=false,sx=0,sl=0,ruch=0;
+  tor.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse')return;dn=true;ruch=0;sx=e.clientX;sl=tor.scrollLeft;});
+  window.addEventListener('pointermove',function(e){if(!dn)return;var d=e.clientX-sx;ruch=Math.max(ruch,Math.abs(d));if(ruch>5)tor.classList.add('ciagnie');tor.scrollLeft=sl-d;});
+  window.addEventListener('pointerup',function(){if(!dn)return;dn=false;setTimeout(function(){tor.classList.remove('ciagnie');},0);});
+  tor.addEventListener('click',function(e){if(ruch>5){e.preventDefault();ruch=0;}},true);
+
+  var sel=document.getElementById('temat');
+  document.querySelectorAll('[data-temat]').forEach(function(a){a.addEventListener('click',function(){sel.value=a.dataset.temat;});});
+  document.getElementById('formularz').addEventListener('submit',function(e){e.preventDefault();
+    document.getElementById('komunikat').textContent='To podgląd strony: formularz zacznie wysyłać wiadomości na docelowej stronie.';});
+})();
+</script>
+</body>
+</html>
